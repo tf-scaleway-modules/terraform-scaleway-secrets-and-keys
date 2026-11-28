@@ -26,8 +26,7 @@ context: |
 
   Project: OpenTofu/Terraform module that manages Scaleway Secret Manager
   secrets and secret versions and Scaleway Key Manager keys in one project
-  (optional `project_id`, default: the provider's project). Published at
-  `gitlab.com/leminnov/terraform/modules/scaleway-secrets-and-keys`; consumers
+  (optional `project_id`, default: the provider's project). Published at https://github.com/tf-scaleway-modules/terraform-scaleway-secrets-and-keys; consumers
   pin it with `?ref=vX.Y.Z`. License: Apache-2.0.
 
   Stack: HCL only. required_version >= 1.11.0 (write-only arguments). Providers

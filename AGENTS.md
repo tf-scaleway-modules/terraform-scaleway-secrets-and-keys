@@ -2,8 +2,8 @@
 
 ## Project
 OpenTofu (>= 1.11.0) and Terraform (>= 1.11.0) module that manages Scaleway Secret Manager secrets and
-versions and Key Manager keys. Published on GitLab at
-`gitlab.com/leminnov/terraform/modules/scaleway-secrets-and-keys`;
+versions and Key Manager keys. Published at
+https://github.com/tf-scaleway-modules/terraform-scaleway-secrets-and-keys (GitLab is a read-only backup mirror);
 consumers pin a git tag. Planning uses OpenSpec (`openspec/`). Engineering
 standards live in the `quality`, `repository` and `terraform` OpenSpec stores, the single
 source of truth; this file only routes to them.

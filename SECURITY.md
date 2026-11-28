@@ -1,5 +1,12 @@
 # Security
 
+## Reporting a vulnerability
+
+Do not open a public issue. Report it privately through
+[GitHub private vulnerability reporting](https://github.com/tf-scaleway-modules/terraform-scaleway-secrets-and-keys/security/advisories/new).
+See the [organization security policy](https://github.com/tf-scaleway-modules/.github/blob/main/SECURITY.md)
+for scope and response times.
+
 ## What lands in state
 
 | Input | In state? | Mitigation |

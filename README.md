@@ -424,7 +424,7 @@ Changes are planned with [OpenSpec](https://github.com/Fission-AI/OpenSpec): `op
    - `terraform_tflint` - Lint the module
 
    The changelog is generated from commit subjects with `mise run changelog`.
-6. Submit a merge request
+6. Open a pull request against `main`; the PR title must follow Conventional Commits, as it becomes the squash-merge commit subject listed in `CHANGELOG.md`.
 
 ## License
 
